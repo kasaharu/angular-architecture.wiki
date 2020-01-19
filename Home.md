@@ -5,3 +5,6 @@
     - strictNullChecks : 予期しない null の混入を防ぐため
     - noImplicitAny : 暗黙の any として扱われないように
 
+
+### memo
+- applications layer (とくに usecase) は「契約による設計」を意識して「事前条件 / 事後条件 / 不変条件」を考えたほうがよさそう
