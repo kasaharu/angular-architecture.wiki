@@ -8,3 +8,9 @@
 
 ### memo
 - applications layer (とくに usecase) は「契約による設計」を意識して「事前条件 / 事後条件 / 不変条件」を考えたほうがよさそう
+
+### やりたいこと
+- HTTP の cache
+- testing factory
+    - mock data の簡略化
+    - HTTP test の簡略化
